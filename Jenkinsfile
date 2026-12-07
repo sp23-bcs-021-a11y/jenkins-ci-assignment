@@ -31,15 +31,13 @@ pipeline {
             }
         }
 
-       stage('Install Dependencies') {
-    steps {
-        sh '''
-            python -m pip install --upgrade pip --break-system-packages
-            requirements.txt
-        '''
-    }
-}
-
+         stage('Install Dependencies') {
+            steps {
+                sh '''
+                    pip install -r requirements.txt --break-system-packages
+                '''
+            }
+        }
         stage('Test') {
             steps {
                 sh '''
