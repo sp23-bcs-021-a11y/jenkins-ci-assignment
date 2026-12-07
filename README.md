@@ -50,3 +50,4 @@ its definition to **Pipeline script from SCM** with the `Jenkinsfile` path.
 Run the job; the JUnit results are published in Jenkins and each build result
 is posted to `http://localhost:5001/reports`. The receiver's health check is
 available at `http://localhost:5001/health`.
+how are you
