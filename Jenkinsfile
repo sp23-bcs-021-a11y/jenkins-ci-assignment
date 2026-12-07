@@ -32,12 +32,12 @@ pipeline {
         }
 
          stage('Install Dependencies') {
-            steps {
-                sh '''
-                    pip install -r requirements.txt --break-system-packages
-                '''
-            }
-        }
+    steps {
+        sh '''
+            pip install -r requirements.txt --break-system-packages --timeout 120 --retries 10
+        '''
+    }
+}
         stage('Test') {
             steps {
                 sh '''
